@@ -1,0 +1,4 @@
+[{"ohne":"Transpositionstabelle","tiefe":5,"stellungen":200,"gleich":163},
+{"ohne":"Zugsortierung","tiefe":5,"stellungen":200,"gleich":144},
+{"ohne":"Null-Zug","tiefe":5,"stellungen":200,"gleich":198},
+{"ohne":"späte Züge kürzen","tiefe":5,"stellungen":200,"gleich":135}]
